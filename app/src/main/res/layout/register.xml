@@ -18,11 +18,14 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:layout_marginTop="98dp"
+            android:layout_marginTop="50dp"
+            android:background="#9C27B0"
+            android:backgroundTint="#3F51B5"
+            android:backgroundTintMode="screen"
             android:fontFamily="serif"
             android:gravity="center"
-            android:text="REGISTER"
-            android:textColor="@color/white"
+            android:text="注册成为球员"
+            android:textColor="#FFC107"
             android:textSize="45sp"
             android:textStyle="bold" />
 
@@ -41,13 +44,15 @@
 
             <EditText
                 android:id="@+id/register_ID"
-                android:layout_marginLeft="7dp"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_gravity="center"
-                android:backgroundTint="@color/white"
-                android:hint="please enter your userID"
-                android:textColorHint="@color/white"
+                android:layout_marginLeft="7dp"
+                android:background="#9C27B0"
+                android:backgroundTint="#3F51B5"
+                android:backgroundTintMode="screen"
+                android:hint="请输入用户名"
+                android:textColorHint="#FFC107"
                 tools:layout_editor_absoluteX="20dp"
                 tools:layout_editor_absoluteY="248dp" />
         </LinearLayout>
@@ -68,14 +73,16 @@
 
             <EditText
                 android:id="@+id/register_password"
-                android:layout_marginLeft="5dp"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_gravity="center"
-                android:backgroundTint="@color/white"
-                android:hint="please enter your password"
+                android:layout_marginLeft="5dp"
+                android:background="#9C27B0"
+                android:backgroundTint="#3F51B5"
+                android:backgroundTintMode="screen"
+                android:hint="请输入密码"
                 android:inputType="textPassword"
-                android:textColorHint="@color/white"
+                android:textColorHint="#FFC107"
                 tools:layout_editor_absoluteX="20dp"
                 tools:layout_editor_absoluteY="248dp" />
 
@@ -98,14 +105,16 @@
 
             <EditText
                 android:id="@+id/confirm_password"
-                android:layout_marginLeft="7dp"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_gravity="center"
-                android:backgroundTint="@color/white"
-                android:hint="please confirm your password"
+                android:layout_marginLeft="7dp"
+                android:background="#9C27B0"
+                android:backgroundTint="#3F51B5"
+                android:backgroundTintMode="screen"
+                android:hint="请确认密码"
                 android:inputType="textPassword"
-                android:textColorHint="@color/white"
+                android:textColorHint="#FFC107"
                 tools:layout_editor_absoluteX="20dp"
                 tools:layout_editor_absoluteY="248dp" />
 
@@ -118,7 +127,7 @@
             android:layout_gravity="center"
             android:layout_marginTop="50dp"
             android:onClick="create"
-            android:text="REGISTER"
+            android:text="注册"
             android:textSize="20sp"
             android:textStyle="bold"
             android:typeface="serif" />

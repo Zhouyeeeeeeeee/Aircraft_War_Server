@@ -9,12 +9,14 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
-        android:layout_marginTop="250dp"
+        android:layout_marginTop="450dp"
+        android:background="#673AB7"
+        android:backgroundTint="#3F51B5"
+        android:backgroundTintMode="screen"
         android:fontFamily="serif"
         android:gravity="center"
-        android:text="您已结束游戏
-                        正等待对手结束游戏"
-        android:textColor="@color/white"
+        android:text="等待对手结束游戏..."
+        android:textColor="#FFC107"
         android:textSize="35sp"
         android:textStyle="bold" />
 

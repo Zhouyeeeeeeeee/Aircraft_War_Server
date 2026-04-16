@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:background="@drawable/bg9">
+    android:background="@drawable/bg9"
+    android:backgroundTintMode="multiply">
 
 
     <LinearLayout
@@ -23,10 +24,13 @@
                 android:id="@+id/textView2"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:background="#9C27B0"
+                android:backgroundTint="#3F51B5"
+                android:backgroundTintMode="screen"
                 android:fontFamily="serif"
-                android:text="排行榜"
+                android:text="名人堂"
                 android:textAlignment="center"
-                android:textColor="@color/white"
+                android:textColor="#FFC107"
                 android:textSize="30sp"
                 android:textStyle="bold" />
 
@@ -42,10 +46,13 @@
                     android:layout_width="40dp"
                     android:layout_height="match_parent"
                     android:layout_weight="3"
+                    android:background="#9C27B0"
+                    android:backgroundTint="#2196F3"
+                    android:backgroundTintMode="screen"
                     android:fontFamily="serif"
-                    android:text="用户"
+                    android:text="选手"
                     android:textAlignment="center"
-                    android:textColor="#FDFDFD"
+                    android:textColor="#FFC107"
                     android:textSize="20sp"
                     android:textStyle="bold" />
 
@@ -54,10 +61,13 @@
                     android:layout_width="40dp"
                     android:layout_height="match_parent"
                     android:layout_weight="3"
+                    android:background="#9C27B0"
+                    android:backgroundTint="#2196F3"
+                    android:backgroundTintMode="screen"
                     android:fontFamily="serif"
                     android:text="分数"
                     android:textAlignment="center"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#FFC107"
                     android:textSize="20sp"
                     android:textStyle="bold" />
 
@@ -66,10 +76,13 @@
                     android:layout_width="149dp"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
+                    android:background="#9C27B0"
+                    android:backgroundTint="#2196F3"
+                    android:backgroundTintMode="screen"
                     android:fontFamily="serif"
                     android:text="时间"
                     android:textAlignment="center"
-                    android:textColor="#FDFDFD"
+                    android:textColor="#FFC107"
                     android:textSize="20sp"
                     android:textStyle="bold" />
 
@@ -92,7 +105,6 @@
 
         </LinearLayout>
     </LinearLayout>
-
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
